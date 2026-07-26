@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta
+      name="description"
+      content="Conversemos sobre tus retos de aprendizaje, conocimiento, inteligencia artificial o transformación.">
+    <meta name="robots" content="index, follow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contacto | Nodo Impulx">
+    <meta property="og:description" content="¿Qué conocimiento quieres impulsar?">
+    <title>Contacto | Nodo Impulx</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Navegación principal">
+        <a class="brand" href="index.html" aria-label="Nodo Impulx, inicio"><span class="brand-mark" aria-hidden="true"></span><span class="brand-copy">NODO <span>Impulx</span></span></a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Abrir menú"><span></span><span></span><span></span></button>
+        <ul class="nav-menu" id="nav-menu">
+          <li><a href="index.html">Inicio</a></li><li><a href="nosotros.html">Nosotros</a></li><li><a href="soluciones.html">Soluciones</a></li><li><a href="como-trabajamos.html">Cómo trabajamos</a></li><li><a href="ideas.html">Ideas</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="contenido">
+      <section class="internal-hero">
+        <div class="container">
+          <span class="eyebrow">Contacto</span>
+          <h1>¿Qué conocimiento quieres impulsar?</h1>
+          <p class="lead">
+            Cuéntanos tu reto de aprendizaje, conocimiento, innovación o
+            transformación. El primer paso es comprenderlo.
+          </p>
+          <p class="breadcrumbs"><a href="index.html">Inicio</a> / Contacto</p>
+        </div>
+      </section>
+
+      <section class="section section-soft">
+        <div class="container contact-layout">
+          <aside class="contact-panel reveal" aria-labelledby="contacto-directo">
+            <span class="eyebrow">Hablemos</span>
+            <h2 id="contacto-directo">Conectemos el reto con nuevas posibilidades</h2>
+            <p>
+              Este formulario permite demostrar la experiencia de contacto del
+              proyecto académico. En una versión comercial se conectará con el
+              correo o sistema de gestión definido por Nodo Impulx.
+            </p>
+            <ul class="contact-list">
+              <li>
+                <strong>Aprendizaje</strong>
+                Cursos, rutas, academias y experiencias.
+              </li>
+              <li>
+                <strong>Conocimiento</strong>
+                Mapas, transferencia y comunidades.
+              </li>
+              <li>
+                <strong>Tecnología e IA</strong>
+                Productividad, asistentes e innovación.
+              </li>
+            </ul>
+          </aside>
+
+          <form class="contact-form reveal" id="contact-form">
+            <div class="section-heading">
+              <span class="eyebrow">Cuéntanos</span>
+              <h2>Iniciemos la conversación</h2>
+            </div>
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="nombre">Nombre completo</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required>
+              </div>
+              <div class="form-group">
+                <label for="correo">Correo electrónico</label>
+                <input id="correo" name="correo" type="email" autocomplete="email" required>
+              </div>
+              <div class="form-group">
+                <label for="organizacion">Organización</label>
+                <input id="organizacion" name="organizacion" type="text" autocomplete="organization">
+              </div>
+              <div class="form-group">
+                <label for="tema">Tema principal</label>
+                <select id="tema" name="tema" required>
+                  <option value="">Selecciona una opción</option>
+                  <option>Aprendizaje y formación</option>
+                  <option>Universidad corporativa</option>
+                  <option>Gestión del conocimiento</option>
+                  <option>Inteligencia artificial</option>
+                  <option>Innovación</option>
+                  <option>Transformación digital</option>
+                </select>
+              </div>
+              <div class="form-group full">
+                <label for="mensaje">¿Cuál es el reto?</label>
+                <textarea id="mensaje" name="mensaje" placeholder="Describe brevemente el contexto y el resultado que buscas…" required></textarea>
+              </div>
+              <fieldset class="form-group full choice-fieldset">
+                <legend>¿Cómo prefieres que te contactemos?</legend>
+                <div class="choice-options">
+                  <label class="choice-option">
+                    <input type="radio" name="contacto-preferido" value="correo" required>
+                    <span>Correo electrónico</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="contacto-preferido" value="videollamada">
+                    <span>Videollamada</span>
+                  </label>
+                  <label class="choice-option">
+                    <input type="radio" name="contacto-preferido" value="telefono">
+                    <span>Llamada telefónica</span>
+                  </label>
+                </div>
+              </fieldset>
+              <div class="form-group full">
+                <label class="check-option">
+                  <input type="checkbox" name="autorizacion" required>
+                  <span>
+                    Autorizo el tratamiento de los datos ingresados para atender
+                    esta solicitud académica.
+                  </span>
+                </label>
+                <label class="check-option">
+                  <input type="checkbox" name="novedades">
+                  <span>Deseo recibir ideas y novedades de Nodo Impulx.</span>
+                </label>
+              </div>
+              <div class="form-group full">
+                <button class="btn btn-primary" type="submit">Enviar mensaje</button>
+              </div>
+            </div>
+            <p class="form-note">
+              Demostración académica: los datos no se envían ni se almacenan.
+            </p>
+            <p class="form-message" id="form-message" tabindex="-1">
+              Gracias. Tu mensaje fue validado correctamente. En la versión
+              académica no se envían datos a un servidor.
+            </p>
+          </form>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading center reveal">
+            <span class="eyebrow">Antes de comenzar</span>
+            <h2>Cuatro preguntas que ayudan a comprender el reto</h2>
+          </div>
+          <div class="grid-4">
+            <article class="card reveal"><span class="card-icon">01</span><h3>¿Qué sucede?</h3><p>Describe la situación actual y sus principales dificultades.</p></article>
+            <article class="card green reveal"><span class="card-icon">02</span><h3>¿A quién afecta?</h3><p>Identifica las personas, equipos o públicos involucrados.</p></article>
+            <article class="card gold reveal"><span class="card-icon">03</span><h3>¿Qué debe cambiar?</h3><p>Explica la capacidad o el resultado que se necesita fortalecer.</p></article>
+            <article class="card reveal"><span class="card-icon">04</span><h3>¿Cómo se medirá?</h3><p>Define la evidencia que permitirá reconocer el avance.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="quote-band">
+        <div class="container reveal">
+          <blockquote>
+            “Conocimiento con sentido y
+            <span class="accent-gold">acción</span> para generar impacto real.”
+          </blockquote>
+          <cite>Nodo Impulx</cite>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-about"><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span class="brand-copy">NODO <span>Impulx</span></span></a><p>Conectamos personas, conocimiento, aprendizaje y tecnología para impulsar la transformación sostenible.</p></div>
+          <div><h2 class="footer-title">Explora</h2><ul class="footer-links"><li><a href="nosotros.html">Nosotros</a></li><li><a href="soluciones.html">Soluciones</a></li><li><a href="ideas.html">Ideas que impulsan</a></li></ul></div>
+          <div><h2 class="footer-title">Conecta</h2><ul class="footer-links"><li><a href="como-trabajamos.html">Cómo trabajamos</a></li><li><a href="proyectos.html">Proyectos</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+        </div>
+        <div class="footer-bottom"><p>© <span data-current-year></span> <strong>Nodo Impulx</strong>.</p><p>Personas, saberes y sostenibilidad.</p></div>
+      </div>
+    </footer>
+  </body>
+</html>
